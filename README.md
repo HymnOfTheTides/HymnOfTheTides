@@ -4,13 +4,9 @@
 
 -   You can call me Niks/Lunar. I'm chill with nicknames too if it isn't anything uncomfortable! 
 
--  I usually sit in TFC area. Might be semi-afk/afk; but feel free to come up and chat with me (unless in DNI criteria)!
+-  I usually sit in/near TFC area or anywhere with my friends. Might be semi-afk/afk; but feel free to come up and chat with me (unless in DNI criteria)!
 
-࿐࿔˚ Though, my social battery is really low sometimes, so I may not be in the mood to chat (´༎ຶ▽༎ຶ`)
-
--  ᴄᴜʀʀᴇɴᴛ ғ/ᴏs : ᴊᴇsᴛᴇʀ (from TFC, selective sharing) and ɢᴏᴊᴏ sᴀᴛᴏʀᴜ (from JJK, sharing)  ╮(╯_╰")╭
-
--  ᴄᴏᴍғᴏʀᴛ ᴄʜᴀʀᴀᴄᴛᴇʀs (that I also kind of kin ฅ゛): ᴄᴏʟᴜᴍʙɪɴᴀ (TFC), ᴘɪᴇʀʀᴏᴛ (TFC), ʜᴜᴍᴍᴇʀ (TSFTL), ᴀᴠᴇʀʏ (SFAWTDE/DAWTDE)
+╰┈➤ Though, my social battery is really low sometimes, so I may not be in the mood to chat (´༎ຶ▽༎ຶ`)
 
 <img width="1500" height="500" alt="Image" src="https://github.com/user-attachments/assets/0b6ab3fb-5772-4fd0-a0e3-971a6fba3324" />
 
@@ -31,8 +27,6 @@
 -  Basic DNI criteria (Pedo, problematic, creepy behaviour, racist, etc) plus hurtfully rude and overly immature people.
 
 -  If you're below 15 years of age, please refrain from interacting with me. I can make exceptions (friends of friends, not overly immature, etc) but I do not feel comfortable with problematic age gaps! IWC if you must.
-
-- DNI or IWC Jester doubles (I only like sharing Jester with people I'm chill/comfortable with!)
 
 <img width="640" height="214" alt="Image" src="https://github.com/user-attachments/assets/44e27197-d4a7-480c-bb14-91c5f48f947e" />
 
